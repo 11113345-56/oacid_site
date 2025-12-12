@@ -1,0 +1,88 @@
+/* General Reset */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Navbar Gradient Theme */
+  .navbar-custom {
+    background: linear-gradient(135deg, #6a00f4, #ff007f);
+  }
+  
+  .navbar-custom .navbar-brand,
+  .navbar-custom .nav-link {
+    color: #fff;
+  }
+  
+  .navbar-custom .nav-link:hover,
+  .navbar-custom .nav-link.active {
+    color: #ffcc00;
+  }
+  
+  .navbar-brand img {
+    height: 40px;
+  }
+  
+  /* Hero Section Gradient */
+  .gradient-hero {
+    background: linear-gradient(135deg, #6a00f4, #ff007f);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .gradient-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25); /* subtle overlay for contrast */
+    z-index: 0;
+  }
+  
+  .gradient-hero .container {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .gradient-hero h1,
+  .gradient-hero p {
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+  }
+  
+  .gradient-hero .btn {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  }
+  
+  /* Document Cards */
+  .doc-card {
+    background-color: #6a00f4;
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .doc-card i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .doc-meta {
+    font-size: 0.9rem;
+    color: #ddd;
+  }
+  
+  .doc-actions .btn {
+    margin-right: 10px;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 15px 0;
+  }
+  
